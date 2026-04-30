@@ -2112,6 +2112,8 @@ checksum = "0fda2ff0d084019ba4d7c6f371c95d8fd75ce3524c3cb8fb653a3023f6323e64"
 [[package]]
 name = "sia_core"
 version = "0.3.1"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "d616be8d6426136b023b36d0980d64806f6df5f2c656300cda46ade71896c8a1"
 dependencies = [
  "base64",
  "bip39",
@@ -2138,6 +2140,8 @@ dependencies = [
 [[package]]
 name = "sia_core_derive"
 version = "0.1.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "65a44e07c208240b7f8c5e7767ec902df3331a12166f3f48031a1e65d4f720ca"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -2147,6 +2151,8 @@ dependencies = [
 [[package]]
 name = "sia_mux"
 version = "0.1.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "2962438c43e275049debfdcbbcb418761ac6155bf85228dc5b227cdbd3ee0d91"
 dependencies = [
  "blake2b_simd",
  "bytes",
@@ -2155,13 +2161,16 @@ dependencies = [
  "ring",
  "thiserror 2.0.18",
  "tokio",
+ "tokio-util",
  "x25519-dalek",
  "zeroize",
 ]
 
 [[package]]
 name = "sia_storage"
-version = "0.7.0"
+version = "0.8.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "84c35b3b9b497215e2bd24b9108440f8e56f165478a7539f5736d6532fee25c9"
 dependencies = [
  "base64",
  "blake2",
