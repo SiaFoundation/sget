@@ -13,13 +13,13 @@ jobs:
     if: github.head_ref == 'release' && github.event.pull_request.merged == true
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v6
         with:
           fetch-depth: 0
       - name: Setup Rust
         run: rustup update stable
       - name: Setup Knope
-        uses: knope-dev/action@v2.1.0
+        uses: knope-dev/action@v2.1.2
       - name: Release
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
