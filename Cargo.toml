@@ -1,0 +1,22 @@
+[package]
+name = "sget"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+description = "Command line tool for downloading Sia share links"
+repository = "https://github.com/n8mgr/sget"
+
+[dependencies]
+anyhow = "1.0"
+clap = { version = "4.5", features = ["derive"] }
+directories = "5.0"
+env_logger = "0.11"
+hex = "0.4"
+indicatif = { version = "0.17", features = ["tokio"] }
+infer = "0.16"
+rpassword = "7.3"
+serde = { version = "1", features = ["derive"] }
+sha2 = "0.10"
+toml = "0.8"
+sia_storage = { path = "../../SiaFoundation/sia-sdk-rs/sia_storage" }
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "fs", "io-util", "io-std"] }
