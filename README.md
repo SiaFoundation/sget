@@ -1,15 +1,23 @@
 # sget
 
-A small command line tool for downloading [Sia](https://sia.tech) share links.
+A small command line tool for downloading [Sia](https://sia.storage) share links.
 Think `curl` for `sia://` URLs.
 
 ## Install
+
+From [crates.io](https://crates.io/crates/sget):
+
+```sh
+cargo install sget
+```
+
+From source (this repo):
 
 ```sh
 cargo install --path .
 ```
 
-This produces a `sget` binary on your `PATH`.
+Either route produces a `sget` binary on your `PATH`.
 
 ## Usage
 

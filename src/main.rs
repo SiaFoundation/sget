@@ -19,7 +19,7 @@ const APP_META: AppMetadata = AppMetadata {
     id: app_id!("8a93bfbe74fa311ad6f906af97deffbb2ff581b9b276e3e40cbf4979c2784e31"),
     name: "sget",
     description: "Command line tool for downloading Sia share links",
-    service_url: "https://github.com/n8mgr/sget",
+    service_url: "https://github.com/SiaFoundation/sget",
     logo_url: None,
     callback_url: None,
 };
